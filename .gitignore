@@ -1,0 +1,13 @@
+# Source data: see README for where to download it
+data/
+
+# Rebuilt when you render
+index_cache/
+index_files/
+.quarto/
+
+# R and system files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
