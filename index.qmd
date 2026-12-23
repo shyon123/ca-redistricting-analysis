@@ -4,6 +4,7 @@ author: Shyon Ganguly
 format:
   dashboard:
     embed-resources: true
+    scrolling: true
 ---
 
 ```{r}
