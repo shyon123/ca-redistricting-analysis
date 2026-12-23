@@ -27,8 +27,8 @@ assumes every block votes like its precinct. Masked precincts and Madera County 
 
 ## Read the report
 
-The full dashboard is [`index.html`](index.html). GitHub shows its source rather than the page, so download it
-and open it in a browser. The code is in [`index.qmd`](index.qmd).
+[View the full dashboard](https://shyon123.github.io/ca-redistricting-analysis/). The code is in
+[`index.qmd`](index.qmd).
 
 ## Reproduce it
 
